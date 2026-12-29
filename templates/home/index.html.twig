@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello HomeController!{% endblock %}
+
+{% block body %}
+<h1>Welcome to my new site</h1>
+    {% if app.user %}
+        <p class="mb-3">
+            You are logged in as {{ app.user.userIdentifier }}, <a href="{{ logout_path() }}">Logout</a>
+        </p>
+        {% else %}
+        <P>
+            <a href="{{ path('app_register') }}">Register</a> or
+            <a href="{{ path('app_login') }}">login</a>
+        </P>
+
+    {% endif %}
+{% endblock %}
