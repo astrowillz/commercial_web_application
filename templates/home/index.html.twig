@@ -8,6 +8,7 @@
         <p class="mb-3">
             You are logged in as {{ app.user.userIdentifier }}, <a href="{{ logout_path() }}">Logout</a>
         </p>
+
         {% else %}
         <P>
             <a href="{{ path('app_register') }}">Register</a> or
